@@ -6,6 +6,7 @@ Usage:
 """
 import datetime
 import glob
+import hashlib
 import html
 import json
 import pathlib
@@ -26,6 +27,13 @@ UMLAUTS = [("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss"),
            ("î", "i"), ("ô", "o"), ("û", "u"), ("ç", "c")]
 
 WORD_RE = re.compile(r"([A-Za-zÄÖÜäöüßÉéÀàÂâÊêÎîÔôÛûÇç][A-Za-zÄÖÜäöüßÉéÀàÂâÊêÎîÔôÛûÇç'\-]*)")
+
+
+def asset_version():
+    h = hashlib.sha1()
+    for name in ("app.js", "style.css"):
+        h.update((ROOT / "assets" / name).read_bytes())
+    return h.hexdigest()[:8]
 
 
 def de_date(iso):
@@ -113,7 +121,7 @@ HEAD = """<!doctype html>
 <meta name="description" content="{desc}">
 <meta name="theme-color" content="#f8f5ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="{base}assets/style.css">
+<link rel="stylesheet" href="{base}assets/style.css?v={ver}">
 </head>
 <body data-base="{base}" data-audio="{audio}">
 <div class="wrap">
@@ -128,7 +136,7 @@ FOOT = """<footer class="foot">
 </footer>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="{base}assets/app.js"></script>
+<script src="{base}assets/app.js?v={ver}"></script>
 </body>
 </html>
 """
@@ -156,7 +164,7 @@ def build_text_page(t, day, prev_t, next_t, timings):
         title="%s — Deutsch lesen" % html.escape(t["title"]),
         desc=html.escape("Deutscher Text für B2: %s (%d Wörter) mit Wortschatz und Aussprache."
                          % (t["title"], t["word_count"])),
-        base=base, audio="../assets/audio/%s.mp3" % t["slug"],
+        base=base, audio="../assets/audio/%s.mp3" % t["slug"], ver=asset_version(),
     )
     doc += """<main>
 <article>
@@ -207,7 +215,7 @@ def build_index(days):
     doc = HEAD.format(
         title="Deutsch lesen — Texte für B2",
         desc="Jeden Tag drei neue deutsche Texte für B2, mit Wortschatz und Aussprache zum Antippen.",
-        base=base, audio="",
+        base=base, audio="", ver=asset_version(),
     )
     doc += """<main>
 <section class="intro">
