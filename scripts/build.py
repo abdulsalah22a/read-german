@@ -189,7 +189,7 @@ def build_text_page(t, day, prev_t, next_t, timings):
 """.format(day=day["day"], date=de_date(day["date"]), title=html.escape(t["title"]),
            count=t["word_count"], minutes=t["minutes"], paras=paras, vocab=vocab,
            pager="\n".join(pager))
-    doc += FOOT.format(base=base)
+    doc += FOOT.format(base=base, ver=asset_version())
     path = TEXTS_DIR / ("%s.html" % t["slug"])
     path.write_text(doc, encoding="utf-8")
     return path
@@ -226,7 +226,7 @@ def build_index(days):
 {blocks}
 </main>
 """.format(blocks="\n".join(blocks))
-    doc += FOOT.format(base=base)
+    doc += FOOT.format(base=base, ver=asset_version())
     (ROOT / "index.html").write_text(doc, encoding="utf-8")
 
 
