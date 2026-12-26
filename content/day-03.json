@@ -1,0 +1,57 @@
+{
+  "day": 3,
+  "date": "2026-12-26",
+  "texts": [
+    {
+      "title": "Der Markt am Samstag",
+      "paragraphs": [
+        "Am Samstag ist der Markt so voll, dass man nicht geradeaus gehen kann, sondern sich schiebt, langsam, wie in einem Fluss. Ich gehe früh, wenn die Bauern ihre Kisten aufstellen und der Nebel noch über den Dächern liegt.",
+        "Ich kaufe fast immer dasselbe: Tomaten, Petersilie, ein Kilo Äpfel, ein halbes Brot. Die Frau am dritten Stand kennt mich. Sie legt mir manchmal eine Handvoll Minze dazu und sagt nichts darüber, als hätte sie sich nur vertan.",
+        "Heute hatte ich kein Kleingeld. Ich suchte in den Taschen, wurde rot und wollte die Tomaten zurückgeben. Sie schob sie mir über die Theke und sagte: „Nächstes Mal.“ Ich fragte, wann sie Pause macht. Sie lachte und sagte, sie habe Pause, wenn die Kisten leer sind.",
+        "Beim Heimgehen habe ich gemerkt, dass der Nebel weg war. Die Straße war voller Menschen, die ihre Tüten trugen, und alles war laut und hell. Ich habe die Minze in die Hand genommen und daran gerochen, und ich war froh, dass ich so früh aufgestanden war."
+      ],
+      "woerter": [
+        ["sich schieben", "يتزاحم ويدفع"],
+        ["der Nebel", "الضباب"],
+        ["das Kleingeld", "الفكّة، النقود الصغيرة"],
+        ["die Handvoll", "حفنة"],
+        ["sich vertun", "يخطئ في الحساب"],
+        ["daran riechen", "يشمّها"]
+      ]
+    },
+    {
+      "title": "Das Zimmer über dem Laden",
+      "paragraphs": [
+        "Über dem kleinen Laden an der Ecke ist ein Zimmer, das seit Jahren leer steht. Ich weiß es, weil ich jeden Abend daran vorbeigehe und das Fenster im dritten Stock immer dunkel ist. Einmal war ein Blumenkasten dort, jetzt steht nichts mehr auf dem Fensterbrett.",
+        "Der Laden unten verkauft Tücher und Knöpfe und Dinge, die niemand mehr kauft. Die Frau sitzt hinter der Kasse und strickt. Wenn ich hineinschaue, hebt sie die Hand, als wollte sie winken, und dann strickt sie weiter.",
+        "Im November ist das Fenster hell geworden. Ein Mann hängt Vorhänge auf, ein Kind legt ein Kissen auf das Fensterbrett. Am Abend steht ein kleines Licht in dem Zimmer, und ich bleibe unten auf der Straße stehen und schaue hinauf wie ein Kind.",
+        "Es ist nichts Besonderes passiert. Niemand hat etwas repariert, niemand hat mich eingeladen. Aber die Straße sieht anders aus, seit dort oben jemand wohnt. Der Laden hat jetzt länger geöffnet, und die Frau hinter der Kasse strickt nicht mehr so viel."
+      ],
+      "woerter": [
+        ["der Blumenkasten", "صندوق الزرع"],
+        ["der Vorhang", "الستارة"],
+        ["das Fensterbrett", "حافة النافذة"],
+        ["stricken", "يحيك"],
+        ["hinaufschauen", "ينظر إلى أعلى"],
+        ["die Kasse", "الكاشير"]
+      ]
+    },
+    {
+      "title": "Die Frau an der Kasse",
+      "paragraphs": [
+        "Die Frau an der Kasse im Supermarkt sagt zu jedem Kunden dasselbe: „Schönen Tag noch.“ Sie sagt es schnell, ohne aufzusehen, und ich habe nie darüber nachgedacht.",
+        "Heute war ich der Letzte. Es war kurz vor zehn, der Laden leer, die Regale halb aufgeräumt. Ich legte meine Sachen auf das Band, und sie zog sie langsam über das Glas, als hätte sie Zeit. Sie fragte, ob ich noch etwas brauche. Ich sagte nein. Sie nickte.",
+        "Beim Einpacken habe ich gesehen, dass sie müde war, wirklich müde, mit dunklen Rändern unter den Augen. Ich sagte: „Sie arbeiten lange.“ Sie sah kurz auf. „Mein Sohn schläft erst um elf“, sagte sie. „Ich will ihn noch sehen.“ Dann hat sie sich bedankt, als hätte ich ihr etwas gegeben.",
+        "Ich bin mit der Tüte hinausgegangen und habe auf der Straße gestanden und gedacht, dass ich sie jahrelang jeden Tag gesehen und nie wirklich angeschaut habe. Morgen, das nehme ich mir vor, werde ich ihr einen Moment länger in die Augen sehen."
+      ],
+      "woerter": [
+        ["das Regal", "الرف"],
+        ["aufräumen", "يرتّب"],
+        ["der Rand", "الحافة، الهالة"],
+        ["sich vornehmen", "يعزم على"],
+        ["in die Augen sehen", "ينظر في العينين"],
+        ["sich bedanken", "يشكر"]
+      ]
+    }
+  ]
+}

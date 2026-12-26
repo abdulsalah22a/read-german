@@ -1,0 +1,56 @@
+{
+  "day": 1,
+  "date": "2026-12-24",
+  "texts": [
+    {
+      "title": "Der Mann am Fenster",
+      "paragraphs": [
+        "Jeden Morgen kurz nach acht betritt der alte Mann dasselbe Café an der Ecke. Die Tür quietscht, wenn er sie öffnet. Er hängt den Mantel an den Haken, zieht den Stuhl am Fenster ein Stück zurück und setzt sich, als hätte er diesen Platz gemietet. Die Kellnerin bringt ihm einen Kaffee, schwarz, ohne Zucker, und ein Glas Wasser. Er bestellt nie etwas. Sie fragt nie.",
+        "Dann öffnet er die Zeitung, faltet sie genau in der Mitte und liest langsam, als würde er jedes Wort wiegen. Manchmal hält er inne und lässt den Blick auf der Straße verweilen. Ein Passant bleibt vor dem Schaufenster stehen, unauffällig, mit den Händen in den Taschen. Er kennt keinen von ihnen.",
+        "Heute bleibt sein Blick länger an einer Frau hängen, die draußen ihren Schal richtet. Sie zögert, dann öffnet sie die Tür und setzt sich zwei Tische weiter. Der alte Mann legt die Zeitung zusammen und sagt, kaum hörbar: „Der Kaffee hier ist gut.“ In diesem Augenblick beginnt der Tag anders als die tausend davor."
+      ],
+      "woerter": [
+        ["quietschen", "يُصدر صريرًا (صوت الباب)"],
+        ["verweilen", "يتمهّل ويبقى قليلًا"],
+        ["der Passant", "المارّ في الطريق"],
+        ["unauffällig", "دون أن يلفت الانتباه"],
+        ["der Augenblick", "اللحظة"],
+        ["kaum hörbar", "بالكاد يُسمَع"]
+      ]
+    },
+    {
+      "title": "Die Nachbarin mit dem Regenschirm",
+      "paragraphs": [
+        "Frau Berger wohnt seit vierzig Jahren im dritten Stock, und seit vierzig Jahren trägt sie einen Regenschirm. Auch heute, an einem Morgen ohne eine einzige Wolke, hält sie ihn unter dem Arm, als wäre er ein Teil von ihr.",
+        "Die Nachbarn haben aufgehört, darüber zu reden. Der Hausmeister sagt, sie sei nur vorsichtig. Die Kinder im Hof sagen, sie sei eine Hexe, und laufen lachend weg, wenn sie die Treppe herunterkommt. Sie lächelt dann, langsam, als hätte sie das Lachen längst verziehen.",
+        "Ich habe sie einmal gefragt. Sie blieb stehen, sah den Himmel an und sagte: „Wenn es anfängt zu regnen, will ich nicht die Einzige sein, die nass wird.“ Dann ging sie weiter, den Bürgersteig entlang, den Schirm geschlossen wie einen Spazierstock.",
+        "Heute regnet es wirklich. Ich sehe sie durch die Straßen gehen, den Schirm jetzt offen, und sie geht nicht schneller als sonst. Vor dem Bäcker bleibt sie stehen, und der Bäcker kommt heraus und stellt ihr einen Stuhl unter das Vordach."
+      ],
+      "woerter": [
+        ["der Regenschirm", "المظلة"],
+        ["verzeihen", "يغفر ويسامح"],
+        ["der Hausmeister", "البوّاب، القائم على العمارة"],
+        ["der Bürgersteig", "الرصيف"],
+        ["das Vordach", "السقيفة فوق المدخل"],
+        ["geschlossen", "مغلق"]
+      ]
+    },
+    {
+      "title": "Der Bäcker am Ende der Straße",
+      "paragraphs": [
+        "Die Bäckerei liegt am Ende der Straße, dort, wo die Häuser niedriger werden und die Stadt fast wie ein Dorf aussieht. Um vier Uhr morgens brennt schon Licht. Wenn ich zur Arbeit fahre, sehe ich es und weiß, dass irgendwo in der Dunkelheit jemand schon wach ist.",
+        "Ich habe dort nie etwas gekauft. Ich hatte es immer eilig, und morgens esse ich nur ein Stück trockenes Brot mit Tee. Vorige Woche aber hatte ich Zeit. Ich trat ein, und der Geruch war so warm, dass ich stehen blieb.",
+        "Der Bäcker ist ein alter Mann mit weißen Händen. Er legte zwei Brötchen in eine Tüte, ohne mich zu fragen, und sagte: „Das erste ist immer umsonst.“ Ich wollte bezahlen. Er schüttelte den Kopf. „Das nächste Mal.“",
+        "Jetzt fahre ich zehn Minuten früher los. Ich stelle mich an die Theke, und wir reden über das Wetter, über die Preise und über seinen Sohn, der nicht Bäcker werden will. Er sagt es ohne Vorwurf, nur ein wenig leise."
+      ],
+      "woerter": [
+        ["es eilig haben", "يكون مستعجلًا"],
+        ["der Vorwurf", "العتاب واللوم"],
+        ["die Theke", "المنضدة، الكاونتر"],
+        ["umsonst", "بالمجان"],
+        ["der Geruch", "الرائحة"],
+        ["die Dunkelheit", "العتمة"]
+      ]
+    }
+  ]
+}

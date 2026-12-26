@@ -1,0 +1,57 @@
+{
+  "day": 2,
+  "date": "2026-12-25",
+  "texts": [
+    {
+      "title": "Der Zug um sechs Uhr",
+      "paragraphs": [
+        "Der Zug um sechs Uhr ist fast leer. Nur ein paar Menschen sitzen am Fenster, die meisten mit geschlossenen Augen. Ich habe meinen Platz am Gang, weil ich glaube, dass ich dann schneller aussteigen kann, obwohl ich das nie wirklich tue.",
+        "Gegenüber sitzt eine Frau, die jeden Tag dasselbe Buch liest. Ich kenne den Einband, ich kenne die Seite, an der sie stehen bleibt. Seit Wochen. Manchmal denke ich, sie liest nicht mehr, sie hält nur die Worte fest.",
+        "Heute Morgen legt sie das Buch zu und schaut mich an. „Wollen Sie es lesen?“, fragt sie. „Ich komme nicht weiter.“ Ich sage, ich könne kaum Deutsch. Sie lacht, kurz und freundlich, und sagt: „Ich auch nicht.“ Dann schiebt sie mir das Buch über den Tisch.",
+        "Ich lese eine Seite, und die Wörter sind einfacher, als ich dachte. Als der Zug hält, gibt sie mir das Buch mit, ohne meinen Namen zu fragen. „Bringen Sie es zurück, wenn Sie fertig sind“, sagt sie. Ich trage es den ganzen Tag mit mir herum, und abends fange ich an zu lesen."
+      ],
+      "woerter": [
+        ["der Einband", "غلاف الكتاب"],
+        ["der Gang", "الممر بين المقاعد"],
+        ["kaum", "بالكاد"],
+        ["weiterkommen", "يتقدّم ويقطع شوطًا"],
+        ["mit sich herumtragen", "يحمله معه طوال الوقت"],
+        ["der Zug hält", "القطار يتوقف"]
+      ]
+    },
+    {
+      "title": "Der alte Hund im Park",
+      "paragraphs": [
+        "Im Park sitzt jeden Abend ein Mann auf der Bank neben dem Brunnen, und neben ihm liegt ein Hund, der nicht mehr richtig laufen kann. Der Hund hebt den Kopf, wenn jemand vorbeigeht, und legt ihn wieder hin. Er bellt nie.",
+        "Ich habe die beiden vor zwei Jahren zum ersten Mal gesehen. Damals lief der Hund noch, langsam, aber er lief. Der Mann warf ihm einen Ball, sehr weit, und der Hund holte ihn zurück, mit stolzer Brust.",
+        "Heute gehe ich jeden Abend denselben Weg, nur um sie zu sehen. Wir sagen nichts. Einmal habe ich ein Stück Brot in der Tasche gehabt und es ihm hingehalten. Der Mann hat den Kopf geschüttelt und gesagt: „Er darf nichts mehr.“ Dann hat er den Hund gestreichelt, sehr lange, und der Hund hat die Augen geschlossen.",
+        "Manchmal setze ich mich auf die andere Bank. Von dort sehe ich, wie der Mann mit dem Hund redet, als wäre er ein Mensch. Vielleicht ist das die einzige Unterhaltung, die sie beide noch brauchen."
+      ],
+      "woerter": [
+        ["der Brunnen", "النافورة"],
+        ["streicheln", "يربّت ويداعب"],
+        ["stolz", "فخور"],
+        ["dürfen", "يُسمح له"],
+        ["die Unterhaltung", "الحديث والمؤانسة"],
+        ["vorbeigehen", "يمرّ من أمام"]
+      ]
+    },
+    {
+      "title": "Die Bibliothek am Dienstag",
+      "paragraphs": [
+        "Dienstags gehe ich in die Bibliothek, nicht weil ich etwas brauche, sondern weil es dort so still ist. Die Türen schließen weich, die Stühle kratzen nur leise auf dem Boden, und die Frau am Empfang nickt, als wäre ich angemeldet.",
+        "Ich sitze am Fenster im zweiten Stock. Von dort sehe ich auf den Hof, auf die Fahrräder und auf den Mann, der jeden Dienstag die Blätter zusammenkehrt. Er arbeitet langsam, ohne Eile, und ich habe das Gefühl, dass ihm niemand gesagt hat, dass man schneller arbeiten kann.",
+        "Letzte Woche saß neben mir ein Junge, vielleicht zwölf, der seine Hausaufgaben nicht verstand. Er seufzte, drehte die Seiten, seufzte wieder. Ich habe ihm nichts gesagt. Nach einer Weile ging er zum Empfang und fragte die Frau um Hilfe. Sie kam an seinen Tisch, setzte sich und erklärte ihm die Aufgabe, dreimal, geduldig, als wäre nichts anderes wichtig.",
+        "Ich habe an diesem Tag nichts gelesen. Ich habe nur zugehört und gedacht, wie selten Menschen so freundlich sind, wenn niemand zusieht."
+      ],
+      "woerter": [
+        ["kehren", "يكنس"],
+        ["seufzen", "يتنهد"],
+        ["geduldig", "صبور"],
+        ["der Empfang", "الاستقبال"],
+        ["ohne Eile", "دون عجلة"],
+        ["zusehen", "يراقب وينظر"]
+      ]
+    }
+  ]
+}
