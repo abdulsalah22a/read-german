@@ -333,3 +333,170 @@ button.vw:hover { color: var(--accent); border-bottom-color: var(--accent); }
   h1 { font-size: 2rem; }
   .intro h1 { font-size: 2.2rem; }
 }
+
+/* ---------- Karte: ein angetipptes Wort ---------- */
+.card {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 40;
+  max-width: 26rem;
+  margin: 0 auto;
+  padding: 1rem 1.05rem 0.85rem;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 6px rgba(0, 0, 0, 0.06);
+  opacity: 0;
+  transform: translateY(0.6rem);
+  pointer-events: none;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.card.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
+
+.card-x {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.45rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 1.15rem;
+  line-height: 1;
+  padding: 0.35rem 0.45rem;
+  cursor: pointer;
+}
+
+.card-top {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-right: 1.4rem;
+}
+
+.card-w { font-size: 1.22rem; }
+
+.card-pos {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.card-ar {
+  margin: 0.35rem 0 0.5rem;
+  font-family: "Segoe UI", Tahoma, system-ui, sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.card-forms {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.18rem 0.7rem;
+  margin: 0 0 0.6rem;
+  font-size: 0.88rem;
+}
+
+.card-forms dt { color: var(--muted); }
+
+.card-forms dd { margin: 0; }
+
+.card-forms:empty { display: none; }
+
+.card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--rule);
+}
+
+.card-actions button {
+  flex: 1 1 0;
+  font: inherit;
+  font-size: 0.86rem;
+  font-family: "Segoe UI", Tahoma, system-ui, sans-serif;
+  padding: 0.45rem 0.3rem;
+  background: none;
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.card-actions button:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---------- Auswahl: Wort-für-Wort-Übersetzung ---------- */
+.selpop {
+  position: fixed;
+  z-index: 45;
+  max-height: 46vh;
+  overflow: auto;
+  padding: 0.6rem 0.7rem 0.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.14s ease;
+}
+
+.selpop.show { opacity: 1; pointer-events: auto; }
+
+.sel-x {
+  position: absolute;
+  top: 0.1rem;
+  right: 0.2rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 1rem;
+  padding: 0.3rem 0.4rem;
+  cursor: pointer;
+}
+
+.sel-hint {
+  margin: 0 0.2rem 0.35rem;
+  font-family: "Segoe UI", Tahoma, system-ui, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.sel-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sel-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.22rem 0.2rem;
+  border-bottom: 1px dotted var(--rule);
+  font-size: 0.86rem;
+}
+
+.sel-list li:last-child { border-bottom: 0; }
+
+.sel-list b { font-weight: 400; color: var(--ink); }
+
+.sel-list span {
+  font-family: "Segoe UI", Tahoma, system-ui, sans-serif;
+  color: var(--muted);
+  text-align: right;
+}
+
+@media (min-width: 40rem) {
+  .card { left: auto; right: auto; left: 50%; transform: translate(-50%, 0.6rem); width: 26rem; }
+  .card.show { transform: translate(-50%, 0); }
+}
