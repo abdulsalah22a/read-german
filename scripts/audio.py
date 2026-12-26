@@ -121,9 +121,14 @@ async def run(force):
     AUDIO.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
     sem = asyncio.Semaphore(6)
-    all_timings = {}
+    all_timings = json.loads(TIMINGS.read_text(encoding="utf-8")) if TIMINGS.exists() else {}
     for day in load_days():
         for text in day["texts"]:
+            sprite = AUDIO / ("%s.mp3" % text["slug"])
+            if not force and sprite.exists() and sprite.stat().st_size > 20000 and text["slug"] in all_timings:
+                print("  %-46s %5d Wörter-Audio  %s (cached)" % (
+                    text["slug"], len(all_timings[text["slug"]]), human(sprite)))
+                continue
             t = await build_text(text, sem, force)
             if t:
                 all_timings[text["slug"]] = t
