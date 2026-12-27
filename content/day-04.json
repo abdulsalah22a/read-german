@@ -1,0 +1,111 @@
+{
+  "day": 4,
+  "date": "2026-12-27",
+  "texts": [
+    {
+      "title": "Der Schlüssel im Briefkasten",
+      "paragraphs": [
+        "Am Dienstag lag ein Zettel in meinem Briefkasten. Frau Kaltenbach aus dem zweiten Stock schrieb, sie sei zwei Wochen weg, und ob ich ihre Blumen gießen könne. Der Schlüssel stecke unter der Fußmatte, und ich solle ihn danach zurücklegen.",
+        "Ich kannte sie nur vom Treppenhaus. Sie nickt immer, sagt aber nie mehr als „Guten Tag“. Am Abend bin ich hochgegangen. Die Wohnung roch nach Kaffee und altem Holz, und auf dem Tisch lag ein angefangenes Kreuzworträtsel. Ich habe die Blumen gegossen, kurz die Fenster geöffnet und mich dabei ertappt, wie ich die Fotos an der Wand ansah.",
+        "Am Freitag kam sie zurück, früher als angekündigt. Ich hörte ihre Schritte über mir. Dann klopfte es an meiner Tür. Sie hielt eine Dose in der Hand und sagte: „Ich habe zu viel Suppe gekocht.“ Wir standen im Flur und redeten, länger als nötig.",
+        "Seitdem grüßen wir uns anders. Nicht lauter, aber mit Namen. Und wenn ich morgens die Treppe hinuntergehe, schaue ich kurz auf die Fußmatte im zweiten Stock, als könnte dort noch etwas liegen, das mir gehört."
+      ],
+      "woerter": [
+        [
+          "der Briefkasten",
+          "صندوق البريد"
+        ],
+        [
+          "gießen",
+          "يسقي النبات"
+        ],
+        [
+          "die Fußmatte",
+          "سجادة الباب"
+        ],
+        [
+          "das Kreuzworträtsel",
+          "الكلمات المتقاطعة"
+        ],
+        [
+          "sich ertappen",
+          "يفاجئ نفسه بفعل ما"
+        ],
+        [
+          "der Flur",
+          "الردهة، الممر"
+        ]
+      ]
+    },
+    {
+      "title": "Der Aufzug, der stehen blieb",
+      "paragraphs": [
+        "Der Aufzug in unserem Bürogebäude ist alt. Er ruckelt beim Anfahren, und zwischen dem vierten und fünften Stock macht er eine Pause, als müsse er sich sammeln. Ich nehme ihn trotzdem jeden Morgen, weil ich die Treppe hasse.",
+        "Am Montag blieb er wirklich stecken. Zwischen mir und einem Mann im grauen Mantel, den ich seit Jahren täglich sehe und nie gegrüßt habe. Wir haben beide auf den Knopf gedrückt und gelacht. Er sagte, er komme zu spät zu einer Besprechung, ich auch. Nach zehn Minuten haben wir aufgehört, auf die Uhr zu schauen.",
+        "Er erzählte von seiner Tochter in Hamburg, und ich von meinem Vater, der nie aus dem Dorf herausgekommen ist. So ein Gespräch führt man im Treppenhaus nie, weil man dort immer schon halb weitergeht. Nach einer halben Stunde hat uns ein Techniker herausgeholt.",
+        "Am nächsten Morgen stand er wieder im Aufzug, im selben grauen Mantel. Wir haben genickt, und dann hat er gefragt, wie es meinem Vater geht. Ich habe es ihm erzählt, bis wir im fünften Stock waren. Seitdem nehme ich die Treppe manchmal nicht."
+      ],
+      "woerter": [
+        [
+          "ruckeln",
+          "يهتز بعنف"
+        ],
+        [
+          "stecken bleiben",
+          "يتوقف ولا يتحرك"
+        ],
+        [
+          "sich sammeln",
+          "يلملم نفسه، يتمهل"
+        ],
+        [
+          "die Besprechung",
+          "الاجتماع"
+        ],
+        [
+          "herausholen",
+          "يُخرج شخصًا من مكان"
+        ],
+        [
+          "nicken",
+          "يومئ برأسه"
+        ]
+      ]
+    },
+    {
+      "title": "Das Radio in der Werkstatt",
+      "paragraphs": [
+        "Die Schuhmacherwerkstatt ist ein schmaler Raum zwischen einem Friseur und einem Handyladen. Drinnen riecht es nach Leder und Klebstoff, und immer läuft leise ein Radio. Hinter der Theke steht Herr Osman, der Schuhe repariert, seit ich denken kann.",
+        "Ich ging hin, weil an meinem linken Stiefel die Naht aufging. Er nahm ihn, drehte ihn zweimal und sagte: „Das wird fünf Euro, und es dauert bis Donnerstag.“ Ich fragte, ob es nicht schneller geht. Er sah mich an, ohne Ärger: „Schneller geht immer. Besser nicht.“",
+        "Ich habe ihm zugesehen. Er hat den Faden angefeuchtet, die Nadel durch das Leder geschoben, langsam, als wäre jede Naht ein eigener Satz. Im Radio kam ein Lied aus den Achtzigern. Er summte mit, falsch, und es war ihm egal. Ein Junge holte einen Schuh ab, den sein Vater vor drei Wochen gebracht hatte.",
+        "Am Donnerstag holte ich den Stiefel. Die Naht ist jetzt dicker als vorher, und das ist gut so. Ich fragte, ob er irgendwann aufhören will. Er hat gelacht und gesagt: „Wenn das Radio kaputtgeht.“"
+      ],
+      "woerter": [
+        [
+          "die Naht",
+          "الدرزة، الخياطة"
+        ],
+        [
+          "der Klebstoff",
+          "الغراء"
+        ],
+        [
+          "aufgehen",
+          "تنفك (الدرزة)"
+        ],
+        [
+          "die Nadel",
+          "الإبرة"
+        ],
+        [
+          "summen",
+          "يدندن"
+        ],
+        [
+          "der Ärger",
+          "الضيق، الغضب"
+        ]
+      ]
+    }
+  ]
+}
