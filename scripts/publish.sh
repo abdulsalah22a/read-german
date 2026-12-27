@@ -7,6 +7,7 @@
 # in the audio step, so audio must run before build.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+export PYTHONDONTWRITEBYTECODE=1   # keine .pyc-Dateien im Repo
 python3 scripts/audio.py
 python3 scripts/build.py
 python3 scripts/deploy.py "${1:-Neue Texte}"
