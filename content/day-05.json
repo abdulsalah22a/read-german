@@ -1,0 +1,111 @@
+{
+  "day": 5,
+  "date": "2026-12-28",
+  "texts": [
+    {
+      "title": "Das falsche Paket",
+      "paragraphs": [
+        "Am Donnerstag stand ein Paket vor meiner Tür, das nicht mir gehörte. Der Name war falsch, die Straße auch, nur die Hausnummer stimmte. Ich habe es hereingetragen, auf den Küchentisch gelegt und zwei Tage ignoriert.",
+        "Am Samstag habe ich es aufgemacht, was man nicht tun sollte. Drinnen lag eine Schachtel Pralinen und eine Karte: „Für Frau Aydin, gute Besserung.“ Keine Anschrift, keine Telefonnummer. Ich habe die Pralinen nicht gegessen, aber ich habe lange auf die Karte geschaut.",
+        "Im Haus gegenüber gibt es einen Friseur, und die Frau an der Kasse kennt dort jeden. Ich habe gefragt, ob sie eine Frau Aydin kennt. Sie dachte kurz nach und sagte: „Dritte Etage, hinter dem Hof, die mit den Geranien.“ Am Abend bin ich hinübergegangen.",
+        "Frau Aydin hat lange an der Tür gebraucht. Sie sah die Schachtel und wurde rot, als hätte sie etwas falsch gemacht. „Von meiner Schwester“, sagte sie leise. „Sie kommt nicht mehr.“ Ich habe gesagt, das Paket habe bei mir gelegen, und sie hat sich dreimal bedankt. Beim Hinausgehen habe ich die Geranien gesehen, die längst vertrocknet waren."
+      ],
+      "woerter": [
+        [
+          "der Aufkleber",
+          "الملصق"
+        ],
+        [
+          "die Schachtel",
+          "العلبة"
+        ],
+        [
+          "die Anschrift",
+          "العنوان"
+        ],
+        [
+          "gute Besserung",
+          "شفاءً عاجلًا"
+        ],
+        [
+          "rot werden",
+          "يحمرّ وجهه"
+        ],
+        [
+          "vertrocknet",
+          "ذابل، جاف"
+        ]
+      ]
+    },
+    {
+      "title": "Der Nachbar, der Klavier übt",
+      "paragraphs": [
+        "Seit drei Jahren wohnt unter mir ein Mann, den ich nur höre. Jeden Abend um halb neun fängt er an zu üben: dieselbe Tonleiter, dann ein Stück, das immer an derselben Stelle stockt. Ich habe mich daran gewöhnt wie an das Ticken einer Uhr.",
+        "Im November hörte es auf. Eine Woche lang war es still, dann zwei. Ich lag abends im Bett und wartete auf die Tonleiter, und als sie nicht kam, konnte ich nicht schlafen. Ich habe mir vorgestellt, was passiert sein könnte, und mich dabei ertappt, wie ich einen wildfremden Menschen vermisste.",
+        "Am zwölften Tag habe ich einen Zettel geschrieben. Nur zwei Sätze: „Ich hoffe, es ist alles in Ordnung. Ich vermisse das Klavier.“ Ich habe ihn nicht eingeworfen, sondern in der Schublade liegen lassen, weil ich es albern fand.",
+        "Am Sonntag hat es wieder angefangen, langsamer als früher, mit Pausen. Ich habe mich hingesetzt und zugehört, ohne etwas zu tun. Später habe ich den Zettel aus der Schublade geholt und ihn trotzdem in seinen Briefkasten geworfen. Am nächsten Abend hat er eine Etage lauter gespielt."
+      ],
+      "woerter": [
+        [
+          "die Tonleiter",
+          "السلّم الموسيقي"
+        ],
+        [
+          "stocken",
+          "يتوقف فجأة"
+        ],
+        [
+          "sich gewöhnen an",
+          "يعتاد على"
+        ],
+        [
+          "wildfremd",
+          "غريب تمامًا"
+        ],
+        [
+          "albern",
+          "سخيف"
+        ],
+        [
+          "einwerfen",
+          "يُلقي في الصندوق"
+        ]
+      ]
+    },
+    {
+      "title": "Der Mann, der die Bänke streicht",
+      "paragraphs": [
+        "Jedes Jahr im April kommt ein Mann in den Park und streicht die Bänke. Er hat einen Eimer mit grüner Farbe, einen Pinsel und ein altes Radio, das er nie einschaltet. Er arbeitet von morgens bis zum Abend und spricht mit niemandem.",
+        "Im letzten Frühling habe ich mich neben ihn gesetzt, auf eine Bank, die noch nicht trocken war. Er hat sofort den Kopf geschüttelt: „Noch nicht. Zwei Stunden.“ Also bin ich gestanden und habe zugesehen, wie er die Lehne strich, langsam, ohne einen Tropfen daneben.",
+        "Nach einer Weile habe ich gefragt, ob er das allein macht. „Früher zu zweit“, hat er gesagt, ohne aufzusehen. „Meine Frau hat die Nummern aufgemalt.“ Ich habe die kleinen Zahlen an den Bankenden gesehen, kaum noch lesbar, und nichts mehr gefragt.",
+        "Als ich am Abend nach Hause ging, war die Bank trocken. Ich habe mich hingesetzt und die Hand auf das Holz gelegt, das noch warm von der Sonne war. Am nächsten Morgen hat er schon an der nächsten Bank gestrichen, und ich habe ihm zugerufen: „Guten Morgen.“ Er hat genickt, fast freundlich."
+      ],
+      "woerter": [
+        [
+          "streichen",
+          "يدهن"
+        ],
+        [
+          "der Eimer",
+          "الدلو"
+        ],
+        [
+          "die Lehne",
+          "مسند المقعد"
+        ],
+        [
+          "aufsehen",
+          "يرفع نظره"
+        ],
+        [
+          "kaum lesbar",
+          "بالكاد مقروء"
+        ],
+        [
+          "zurufen",
+          "ينادي على أحد"
+        ]
+      ]
+    }
+  ]
+}
