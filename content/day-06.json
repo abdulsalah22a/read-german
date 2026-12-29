@@ -1,0 +1,111 @@
+{
+  "day": 6,
+  "date": "2026-12-29",
+  "texts": [
+    {
+      "title": "Der erste Schnee",
+      "paragraphs": [
+        "Es hat in der Nacht angefangen zu schneien, und morgens war die Stadt leiser als sonst. Die Autos fuhren langsam, die Schritte klangen dumpf, und die Kinder aus dem Haus gegenüber standen schon im Hof, bevor ich die Zeitung geholt hatte.",
+        "Frau Petrov aus dem Erdgeschoss hat den Gehweg gefegt, nicht weil es nötig war, sondern weil sie es jeden Winter tut. Sie fegt immer nur bis zur Hälfte, dann hört sie auf. Ich habe sie einmal gefragt, warum. Sie sagte: „Damit die anderen auch etwas zu tun haben.“",
+        "Am Nachmittag habe ich einen Schneemann gesehen, der schief stand, mit einer Karotte, die zu groß war. Die Kinder waren weg, nur der Schneemann war noch da. Jemand hatte ihm einen Schal umgebunden, den ich kannte: rot mit grauen Streifen, der von Frau Petrov.",
+        "Am Abend ist der Schnee matschig geworden. Der Schneemann hat den Kopf verloren und sah aus wie ein Haufen. Ich habe die Karotte aufgehoben und auf die Fensterbank gelegt, als könnte sie noch jemand brauchen."
+      ],
+      "woerter": [
+        [
+          "der Gehweg",
+          "الرصيف"
+        ],
+        [
+          "fegen",
+          "يكنس"
+        ],
+        [
+          "dumpf",
+          "مكتوم الصوت"
+        ],
+        [
+          "der Schal",
+          "الوشاح"
+        ],
+        [
+          "matschig",
+          "طيني مبلل"
+        ],
+        [
+          "aufheben",
+          "يلتقط من الأرض"
+        ]
+      ]
+    },
+    {
+      "title": "Der Busfahrer, der wartet",
+      "paragraphs": [
+        "Der Bus um sieben fährt jeden Morgen von derselben Haltestelle ab, und jeden Morgen kommt eine Frau angerannt, die ihn fast verpasst. Der Fahrer sieht sie im Spiegel und wartet. Nicht lange, vielleicht zehn Sekunden, aber er wartet.",
+        "Einmal habe ich neben ihm gestanden, als sie nicht kam. Er hat die Tür offen gelassen, auf die Uhr geschaut und dann gesagt: „Sie kommt gleich.“ Die Leute hinter mir haben geseufzt. Zwei Minuten später ist sie gekommen, mit offenen Haaren und einer Tüte in der Hand.",
+        "Im Januar war sie eine Woche nicht da. Der Fahrer hat jeden Morgen länger in den Spiegel geschaut, bevor er losfuhr. Am achten Tag hat er mich gefragt, ob ich sie kenne. Ich habe nein gesagt, und er hat genickt, als hätte er das erwartet.",
+        "Seitdem grüßen wir uns, wenn sie einsteigt, drei oder vier Leute im Bus, die vorher nie etwas gesagt haben. Sie merkt es nicht. Sie sucht sich einen Platz und liest, und der Bus fährt weiter, ein bisschen später als der Fahrplan will."
+      ],
+      "woerter": [
+        [
+          "verpassen",
+          "يفوّت"
+        ],
+        [
+          "der Spiegel",
+          "المرآة"
+        ],
+        [
+          "seufzen",
+          "يتنهّد"
+        ],
+        [
+          "einsteigen",
+          "يركب"
+        ],
+        [
+          "der Fahrplan",
+          "جدول المواعيد"
+        ],
+        [
+          "losfahren",
+          "ينطلق، يتحرك"
+        ]
+      ]
+    },
+    {
+      "title": "Die Telefonzelle an der Ecke",
+      "paragraphs": [
+        "An der Ecke vor dem Bahnhof steht noch eine Telefonzelle. Sie ist grau, das Glas ist milchig, und ein Zettel klebt daran: „Außer Betrieb.“ Sie wird nicht abgebaut, weil niemand weiß, wer dafür zuständig ist, und weil sie niemandem wehtut.",
+        "Einmal, im Herbst, stand ein alter Mann darin. Er hatte den Hörer in der Hand und sprach, obwohl das Telefon längst abgeschaltet ist. Er sprach langsam, mit langen Pausen, als würde er zuhören. Ich hatte es eilig, aber ich bin stehen geblieben, bis er fertig war.",
+        "Als er herauskam, hat er mich angesehen und gelächelt. „Meine Frau“, sagte er. „Sie hört mich nicht mehr, aber ich erzähle ihr trotzdem, was los ist.“ Ich wusste nicht, was ich sagen sollte, und habe nur genickt.",
+        "Seitdem gehe ich jeden Dienstag daran vorbei, und manchmal steht er wieder darin. Die Zelle ist für mich nicht mehr außer Betrieb, sondern besetzt. Ich gehe leiser vorbei, damit ich ihn nicht störe. Einmal hat er mir durch das milchige Glas zugewinkt, und ich habe zurückgewinkt, ohne nachzudenken."
+      ],
+      "woerter": [
+        [
+          "außer Betrieb",
+          "خارج الخدمة"
+        ],
+        [
+          "milchig",
+          "معتم، حليبي"
+        ],
+        [
+          "der Hörer",
+          "سماعة الهاتف"
+        ],
+        [
+          "abgeschaltet",
+          "موقوف، مقطوع"
+        ],
+        [
+          "zuständig",
+          "مسؤول عن"
+        ],
+        [
+          "besetzt",
+          "مشغول"
+        ]
+      ]
+    }
+  ]
+}
