@@ -1,0 +1,111 @@
+{
+  "day": 7,
+  "date": "2026-12-30",
+  "texts": [
+    {
+      "title": "Der Kiosk in der Nacht",
+      "paragraphs": [
+        "Der Kiosk am Bahnhofsvorplatz hat bis drei Uhr nachts geöffnet. Der Mann darin sitzt auf einem Hocker, hört Radio und verkauft Zigaretten, Wasser und Zeitungen von gestern. Ich gehe oft nach der Spätschicht hin, weil ich dann nicht schlafen kann.",
+        "Er redet nicht viel, aber er merkt sich alles. Er weiß, dass der Taxifahrer mit der roten Jacke immer zwei Kaffee nimmt, dass die Frau von der Reinigung nur am Wochenende kommt und dass ich seit Monaten dasselbe kaufe: eine Flasche Wasser und eine Tüte Erdnüsse.",
+        "In der Nacht vor Weihnachten habe ich ihm eine Tafel Schokolade hingelegt, ohne etwas zu sagen. Er hat sie angesehen, dann mich, und hat sie in die Schublade gelegt, nicht auf den Verkaufstisch. Seitdem legt er mir manchmal die Erdnüsse hin, bevor ich frage.",
+        "Vorige Woche hat er gesagt: „Sie sehen müde aus.“ Das war alles. Ich habe genickt und bin gegangen, und auf dem Heimweg war die Straße so leer, dass ich mich gefragt habe, wer eigentlich für wen da ist."
+      ],
+      "woerter": [
+        [
+          "der Kiosk",
+          "الكشك"
+        ],
+        [
+          "die Spätschicht",
+          "الوردية المسائية"
+        ],
+        [
+          "sich merken",
+          "يتذكّر"
+        ],
+        [
+          "die Schublade",
+          "الدرج"
+        ],
+        [
+          "die Tafel Schokolade",
+          "لوح شوكولاتة"
+        ],
+        [
+          "müde",
+          "متعب"
+        ]
+      ]
+    },
+    {
+      "title": "Der Friseur, der nicht redet",
+      "paragraphs": [
+        "Mein Friseur redet nicht. Nicht, dass er unfreundlich wäre: Er nickt, fragt mit den Augen, wie kurz es sein soll, und arbeitet dann eine halbe Stunde lang, ohne ein Wort zu sagen.",
+        "Am Anfang war mir das unangenehm. Ich habe selbst Gespräche angefangen, über das Wetter, über den Verkehr, und er hat nur „hm“ gesagt. Dann habe ich aufgehört, und es war plötzlich schön, so still dazusitzen, während die Schere klickt.",
+        "Einmal hat ein neuer Kunde ihn gefragt, ob er keine Lust auf Reden habe. Er hat kurz überlegt und gesagt: „Ich höre den ganzen Tag Menschen zu, wenn ich will. Beim Schneiden muss ich sehen.“ Dann hat er sich wieder dem Haar zugewandt.",
+        "Ich gehe seit drei Jahren dorthin. Wenn ich hineinkomme, hebt er die Hand, und ich setze mich. Manchmal legt er mir den Spiegel in die Hand, so dass ich selbst entscheide, ob es gut genug ist. Das ist mehr Gespräch, als ich in anderen Stühlen bekomme, und es genügt mir."
+      ],
+      "woerter": [
+        [
+          "der Friseur",
+          "الحلاق"
+        ],
+        [
+          "die Schere",
+          "المقص"
+        ],
+        [
+          "klicken",
+          "يُصدر طقطقة"
+        ],
+        [
+          "unangenehm",
+          "غير مريح"
+        ],
+        [
+          "sich zuwenden",
+          "يتوجه إلى"
+        ],
+        [
+          "der Stuhl",
+          "الكرسي"
+        ]
+      ]
+    },
+    {
+      "title": "Der Fluss im Winter",
+      "paragraphs": [
+        "Der Fluss ist im Winter ein anderer Fluss. Das Wasser ist dunkler, die Bäume am Ufer sind kahl, und die Spaziergänger sind so eingepackt, dass man ihre Gesichter nicht erkennt. Ich gehe jeden Sonntag dieselbe Strecke, zwei Brücken hin und zurück.",
+        "Dort, wo die Bank unter der alten Weide steht, sitzt manchmal eine Frau mit einer Thermoskanne. Sie trinkt Tee und sieht auf das Wasser. Einmal habe ich mich neben sie gesetzt, und sie hat mir ohne Frage eine Tasse gegeben, die sie extra dabeihatte.",
+        "Wir haben nicht viel gesprochen. Sie sagte, sie komme hierher, weil ihr Mann früher jeden Morgen über die Brücke gegangen ist, zur Arbeit, dreißig Jahre lang. Jetzt ist sie diejenige, die den Weg kennt und nicht mehr gehen muss.",
+        "Gestern war sie nicht da. Die Bank war kalt, und auf dem Wasser lag ein dünner grauer Film. Ich habe gewartet, bis mir die Hände wehtaten, und dann bin ich weitergegangen, langsamer als sonst. Am nächsten Sonntag will ich eine Thermoskanne mitbringen."
+      ],
+      "woerter": [
+        [
+          "kahl",
+          "عاري من الأوراق"
+        ],
+        [
+          "das Ufer",
+          "الضفة"
+        ],
+        [
+          "die Weide",
+          "شجرة الصفصاف"
+        ],
+        [
+          "die Thermoskanne",
+          "الترمس"
+        ],
+        [
+          "der Film",
+          "طبقة رقيقة"
+        ],
+        [
+          "wehtun",
+          "يؤلم"
+        ]
+      ]
+    }
+  ]
+}
