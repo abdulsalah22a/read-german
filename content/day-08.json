@@ -1,0 +1,111 @@
+{
+  "day": 8,
+  "date": "2026-12-31",
+  "texts": [
+    {
+      "title": "Der Baum, der zu lange bleibt",
+      "paragraphs": [
+        "Frau Beckmann aus dem ersten Stock hat ihren Weihnachtsbaum noch im Februar. Ich sehe ihn vom Hof aus: eine Tanne im Wohnzimmer, die jeden Tag ein bisschen schiefer wird, mit Kugeln, die nicht mehr glänzen.",
+        "Im Haus lachen alle darüber. Der Hausmeister sagt, sie habe ihn vergessen, und die Kinder behaupten, sie schlafe darunter. Ich habe nie gefragt, weil ich es für eine dieser Sachen hielt, die einen nichts angehen.",
+        "Anfang Februar habe ich sie im Treppenhaus getroffen, mit einer Kiste alter Kugeln. Sie sagte, ihr Mann habe den Baum immer bis zum ersten warmen Tag stehen lassen. „Er sagte, solange er grün ist, ist das Jahr noch nicht vorbei.“ Dann hat sie die Kiste abgestellt und ist weitergegangen.",
+        "Vorige Woche war der Baum weg. Im Wohnzimmer stand nur noch der Ständer, und daneben ein Stuhl, auf dem sie saß und aus dem Fenster sah. Ich habe ihr durch das Fenster zugewunken. Sie hat zurückgewunken, langsam, als wäre es das erste Mal."
+      ],
+      "woerter": [
+        [
+          "der Weihnachtsbaum",
+          "شجرة عيد الميلاد"
+        ],
+        [
+          "schief",
+          "مائل"
+        ],
+        [
+          "glänzen",
+          "يلمع"
+        ],
+        [
+          "der Hausmeister",
+          "البواب"
+        ],
+        [
+          "die Kugel",
+          "كرة الزينة"
+        ],
+        [
+          "zuwinken",
+          "يلوّح لشخص"
+        ]
+      ]
+    },
+    {
+      "title": "Die Frau im Wartezimmer",
+      "paragraphs": [
+        "Im Wartezimmer beim Arzt sitzen wir alle in einer Reihe, mit Nummern in der Hand, und schauen auf die Tür. Neben mir sitzt ein alter Mann, der ein Kreuzworträtsel löst und dabei laut mitdenkt.",
+        "Auf dem Tisch liegen Zeitschriften von vor zwei Jahren. Eine Frau mit einem Jungen versucht, ihm die Jacke auszuziehen, und der Junge will nicht. Sie sagt dreimal dasselbe, ohne lauter zu werden, und dann gibt sie auf und setzt sich mit ihm auf den Schoß.",
+        "Der alte Mann schaut auf und sagt zu dem Jungen: „Kannst du mir helfen? Ich finde das Wort nicht.“ Der Junge schaut hin, denkt nach, sagt etwas Falsches, und der Mann nickt: „Fast.“ Dann sitzen sie zu zweit über dem Rätsel, und die Frau kann endlich ihre Jacke ausziehen.",
+        "Als mein Name aufgerufen wird, stehe ich auf, und der Junge winkt mir, als wäre ich ein Freund, der kurz weggeht. Ich habe zurückgewunken. Auf dem Flur habe ich gemerkt, dass ich gar nicht weiß, weshalb ich eigentlich hier bin."
+      ],
+      "woerter": [
+        [
+          "das Wartezimmer",
+          "غرفة الانتظار"
+        ],
+        [
+          "die Zeitschrift",
+          "المجلة"
+        ],
+        [
+          "der Schoß",
+          "الحضن"
+        ],
+        [
+          "aufgeben",
+          "يستسلم، يتخلى"
+        ],
+        [
+          "mitdenken",
+          "يفكر مع غيره بصوت مسموع"
+        ],
+        [
+          "aufgerufen werden",
+          "يُنادى على اسمه"
+        ]
+      ]
+    },
+    {
+      "title": "Das Taxi um vier Uhr morgens",
+      "paragraphs": [
+        "Um vier Uhr morgens gibt es kaum noch Autos, und die wenigen, die es gibt, sind Taxis. Ich habe eines genommen, weil mein Zug so früh ging, und der Fahrer hat sofort angefangen zu reden, als hätte er nur darauf gewartet.",
+        "Er erzählte, dass er seit zwanzig Jahren nachts fährt. Er kenne die Stadt anders als die Leute, die morgens zur Arbeit gehen: Er wisse, wo um drei Uhr noch Licht brennt, und in welchen Straßen man im Winter nicht durchkommt.",
+        "Ich fragte, ob er nie müde sei. Er sagte: „Müde bin ich immer. Aber in der Nacht habe ich das Gefühl, dass ich etwas tue, das sonst keiner tun will.“ Dann hielt er an einer Ampel und sah mich im Rückspiegel an.",
+        "Am Bahnhof hat er mir geholfen, den Koffer aus dem Kofferraum zu heben. Er hat sich bedankt, als hätte ich ihm etwas gegeben. Ich habe ihm mehr gegeben, als auf dem Zähler stand, und er hat es genommen, ohne etwas zu sagen, und gewartet, bis ich im Gebäude war."
+      ],
+      "woerter": [
+        [
+          "der Kofferraum",
+          "صندوق السيارة"
+        ],
+        [
+          "der Zähler",
+          "العدّاد"
+        ],
+        [
+          "die Ampel",
+          "إشارة المرور"
+        ],
+        [
+          "der Rückspiegel",
+          "مرآة الرؤية الخلفية"
+        ],
+        [
+          "anhalten",
+          "يتوقف"
+        ],
+        [
+          "der Koffer",
+          "الحقيبة"
+        ]
+      ]
+    }
+  ]
+}
