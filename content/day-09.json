@@ -1,0 +1,111 @@
+{
+  "day": 9,
+  "date": "2027-01-01",
+  "texts": [
+    {
+      "title": "Das Fahrrad am Laternenpfahl",
+      "paragraphs": [
+        "An unserem Laternenpfahl steht seit dem Herbst ein Fahrrad. Es ist alt, die Kette ist verrostet, und das Schloss ist so dick, dass niemand es aufbekommt. Die Leute gehen daran vorbei, als wäre es ein Stück der Straße, wie ein Schild oder ein Baum.",
+        "Im Dezember hat jemand einen Zettel daran geklebt: „Gehört das jemandem?“ Darunter standen drei Telefonnummern, dann fünf, dann keine mehr. Der Regen hat die Zettel abgewaschen, und das Rad stand weiter da, mit einem Sattel voller Schnee.",
+        "Im Januar kam ein Mann mit einem Schlüssel. Er war jung, trug einen grauen Mantel und hatte es eilig. Er schloss auf, sah, dass beide Reifen platt waren, und lachte kurz, als hätte er eine alte Rechnung beglichen.",
+        "Er schob das Fahrrad an mir vorbei und sagte: „Das war meins. Ich habe es hier vergessen, als ich weggezogen bin.“ Dann drehte er sich um und fragte: „Wissen Sie, wo man hier einen Reifen repariert?“ Ich habe ihm den Schuhmacher genannt, und er hat sich bedankt."
+      ],
+      "woerter": [
+        [
+          "der Laternenpfahl",
+          "عمود الإنارة"
+        ],
+        [
+          "verrostet",
+          "صَدِئ"
+        ],
+        [
+          "aufschließen",
+          "يفتح بالقفل"
+        ],
+        [
+          "platt",
+          "فارغ (الإطار)"
+        ],
+        [
+          "der Sattel",
+          "سرج الدراجة"
+        ],
+        [
+          "begleichen",
+          "يسدد (حسابًا)"
+        ]
+      ]
+    },
+    {
+      "title": "Die Reinigung an der Ecke",
+      "paragraphs": [
+        "In der Reinigung an der Ecke arbeiten zwei Frauen, und zwischen den Kleiderstangen hängt ein Mantel, der seit Jahren niemandem gehört. Er ist grau, mit einem Kragen aus Wolle, und er hat ein kleines Schild: „Nicht abgeholt.“",
+        "Ich bringe dort zweimal im Jahr etwas hin, meistens einen Mantel, den ich im Winter brauche. Die ältere Frau schreibt eine Nummer auf einen Zettel und sagt immer denselben Satz: „Donnerstag können Sie ihn holen.“ Dann schiebt sie das Kleidungsstück in eine Folie und legt es hinten auf das Regal.",
+        "Einmal habe ich gefragt, was mit dem grauen Mantel ist. Sie hat die Schultern gezogen: „Er stand im Herbst da. Der Herr hat gesagt, er holt ihn nächste Woche.“ Dann hat sie leiser gesagt: „Das ist fünf Jahre her.“",
+        "Im Winter ist es kalt gewesen, und ich habe gedacht, dass jemand diesen Mantel gebraucht hätte. Aber ich habe nichts gesagt. Als ich das letzte Mal dort war, hing er noch da, frisch gebügelt, mit dem Schild am Ärmel, als würde er jeden Tag darauf warten, abgeholt zu werden."
+      ],
+      "woerter": [
+        [
+          "die Reinigung",
+          "المصبغة"
+        ],
+        [
+          "die Kleiderstange",
+          "قضيب الملابس"
+        ],
+        [
+          "der Kragen",
+          "الياقة"
+        ],
+        [
+          "abholen",
+          "يستلم"
+        ],
+        [
+          "bügeln",
+          "يكوي"
+        ],
+        [
+          "die Schulter",
+          "الكتف"
+        ]
+      ]
+    },
+    {
+      "title": "Der Junge mit den Zeitungen",
+      "paragraphs": [
+        "Um halb sechs höre ich unten die Haustür. Es ist der Junge, der die Zeitungen austrägt, zwölf oder dreizehn Jahre alt, mit einer Tasche, die schwerer ist als er. Er wirft die Zeitung nicht, er legt sie hin.",
+        "Im Winter hat er keine Handschuhe. Ich habe es gesehen, als er einmal auf dem Rückweg stehen blieb und die Hände in den Ärmeln versteckte. Ich habe lange überlegt, ob ich ihm meine alten geben soll, und es dann nicht getan, weil ich nicht wusste, wie man so etwas sagt.",
+        "Im Februar habe ich sie einfach in eine Tüte gelegt und auf die Treppe gestellt, mit einem Zettel: „Für die Zeitungen. Danke.“ Am nächsten Morgen hatte er sie an, und er hat nicht hinaufgeschaut, aber er hat die Zeitung genauer hingelegt als sonst.",
+        "Im Sommer hat er aufgehört, Zeitungen zu bringen. Jetzt macht es ein Mann mit einem Auto, der sie in den Briefkasten steckt, und niemand weiß mehr, wie der Junge heißt, der jeden Morgen um halb sechs unten die Tür gehört hat."
+      ],
+      "woerter": [
+        [
+          "austragen",
+          "يوزّع"
+        ],
+        [
+          "verstecken",
+          "يخفي"
+        ],
+        [
+          "die Tüte",
+          "الكيس"
+        ],
+        [
+          "der Ärmel",
+          "الكم"
+        ],
+        [
+          "der Handschuh",
+          "القفاز"
+        ],
+        [
+          "hinlegen",
+          "يضع، يُنزل"
+        ]
+      ]
+    }
+  ]
+}
