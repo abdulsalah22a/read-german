@@ -1,0 +1,111 @@
+{
+  "day": 10,
+  "date": "2027-01-02",
+  "texts": [
+    {
+      "title": "Das Schwimmbad im Winter",
+      "paragraphs": [
+        "Im Winter ist das Schwimmbad fast leer. Draußen ist es dunkel, wenn ich um sieben hineingehe, und drinnen ist alles blau und laut, weil die Stimmen von den Fliesen zurückkommen. Ich schwimme meine Bahnen, dreißig, und zähle sie, weil ich sonst vergesse, wo ich bin.",
+        "Auf der Bahn neben mir schwimmt eine alte Frau, sehr langsam, mit dem Kopf über dem Wasser. Sie überholt niemanden, und niemand überholt sie. Wenn sie an der Wand ankommt, hält sie sich fest und atmet, und dann schwimmt sie weiter.",
+        "Einmal habe ich sie gefragt, wie lange sie das schon macht. Sie hat gelacht: „Seit mein Mann tot ist. Er wollte immer, dass ich Sport mache.“ Dann hat sie sich das Wasser aus dem Gesicht gewischt und gesagt: „Jetzt mache ich es für mich.“",
+        "Nach dem Schwimmen sitzen wir manchmal in der Umkleide und reden über nichts. Sie sagt, das Wasser sei an manchen Tagen wärmer als an anderen, und ich glaube ihr, obwohl ich es nie merke."
+      ],
+      "woerter": [
+        [
+          "die Bahn",
+          "حارة السباحة"
+        ],
+        [
+          "überholen",
+          "يتجاوز، يسبق"
+        ],
+        [
+          "sich festhalten",
+          "يتشبث"
+        ],
+        [
+          "die Umkleide",
+          "غرفة تغيير الملابس"
+        ],
+        [
+          "wischen",
+          "يمسح"
+        ],
+        [
+          "die Fliese",
+          "البلاط"
+        ]
+      ]
+    },
+    {
+      "title": "Die Apotheke am Sonntag",
+      "paragraphs": [
+        "Am Sonntag hat nur eine Apotheke in der Stadt geöffnet, und alle, die etwas brauchen, stehen dort in einer Reihe. Ich war an einem Sonntag im Januar dort, mit Halsschmerzen und ohne Geduld.",
+        "Vor mir stand ein Vater mit einem Kind auf dem Arm. Das Kind war vielleicht drei, hatte rote Wangen und schlief mit offenem Mund. Der Vater hielt ein Rezept in der Hand, das schon zweimal gefaltet und wieder aufgemacht worden war.",
+        "Die Frau hinter dem Tresen sagte, das Medikament sei nicht da, sie könne es bestellen. Der Vater fragte, wann es käme. „Dienstag“, sagte sie. Er sah auf das Kind und dann auf die Uhr, als könnte er die zwei Tage irgendwo abholen.",
+        "Dann hat sie telefoniert, lange, mit drei anderen Apotheken, und am Ende hat sie ihm eine Adresse aufgeschrieben, zwanzig Minuten zu Fuß. Er hat sich bedankt, das Kind auf die andere Schulter gelegt und ist gegangen. Als ich an die Reihe kam, hatte ich das Gefühl, nicht mehr so wichtig zu sein."
+      ],
+      "woerter": [
+        [
+          "die Apotheke",
+          "الصيدلية"
+        ],
+        [
+          "das Rezept",
+          "الروشتة"
+        ],
+        [
+          "bestellen",
+          "يطلب"
+        ],
+        [
+          "der Tresen",
+          "الكاونتر"
+        ],
+        [
+          "die Reihe",
+          "الصف"
+        ],
+        [
+          "die Wange",
+          "الوجنة"
+        ]
+      ]
+    },
+    {
+      "title": "Die Frau, die im Bus strickt",
+      "paragraphs": [
+        "Im Bus um halb acht sitzt jeden Tag eine Frau und strickt. Sie sitzt am Fenster, die Tasche auf dem Schoß, und die Nadeln bewegen sich so schnell, dass man nicht mitkommt. Es ist ein Schal, glaube ich, seit Wochen derselbe Schal.",
+        "Ich habe sie einmal angesprochen, weil mir eine Masche heruntergefallen war und ich nicht wusste, wie ich es sagen sollte. Sie hat gelacht und gesagt: „Fragen kostet nichts.“ Dann hat sie mir erklärt, wie man eine Masche wieder aufnimmt, mit einer Geduld, die ich von Fremden nicht kenne.",
+        "Seitdem grüßen wir uns. Manchmal zeigt sie mir, was sie macht, und ich sage, dass ich das nie lernen würde, und sie sagt, dass jeder das sagt. Einmal hatte sie zwei Nadeln in der Hand und eine dritte im Haar.",
+        "Im März hat sie mir einen kleinen Schal geschenkt, nicht schön, ein bisschen ungleich, aber warm. Ich habe ihn den ganzen Winter getragen. Wenn sie ihn sieht, nickt sie, als hätte sie eine Prüfung bestanden."
+      ],
+      "woerter": [
+        [
+          "stricken",
+          "يحيك (تريكو)"
+        ],
+        [
+          "die Masche",
+          "الغرزة"
+        ],
+        [
+          "die Geduld",
+          "الصبر"
+        ],
+        [
+          "aufnehmen",
+          "يستعيد غرزة"
+        ],
+        [
+          "ungleich",
+          "غير متساوٍ"
+        ],
+        [
+          "der Fremde",
+          "الغريب"
+        ]
+      ]
+    }
+  ]
+}
